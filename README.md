@@ -1,5 +1,7 @@
 # Hi there, I'm Saray Kim 👋
 
+![comic_underwater_hero](comic_underwater_hero.gif)
+
 ### Software Developer ◦ Cybersecurity Learner ◦ AI & Machine Learning Enthusiast
 
 Welcome to my GitHub profile! I'm a software developer passionate about building practical software solutions, exploring artificial intelligence, and continuously improving my engineering skills.
