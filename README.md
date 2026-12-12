@@ -1,4 +1,4 @@
-![comic_underwater_hero](comic_underwater_hero.gif)
+![comic_underwater_hero](comic_underwater_hero_half.gif)
 
 # Hi there, I'm Saray Kim 👋
 
