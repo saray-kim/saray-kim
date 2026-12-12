@@ -1,4 +1,4 @@
-![comic_underwater_hero](comic_underwater_hero_half.gif)
+<img src="comic_underwater_hero.gif" width="100%" alt="Comic underwater hero">
 
 # Hi there, I'm Saray Kim 👋
 
