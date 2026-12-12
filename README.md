@@ -1,6 +1,6 @@
 # Hi there, I'm Saray Kim 👋
 
-### Software Developer | AI & Machine Learning Enthusiast | Cybersecurity Learner
+### Software Developer ◦ Cybersecurity Learner ◦ AI & Machine Learning Enthusiast
 
 Welcome to my GitHub profile! I'm a software developer passionate about building practical software solutions, exploring artificial intelligence, and continuously improving my engineering skills.
 
@@ -8,7 +8,7 @@ My interests include backend development, web applications, financial technology
 
 ---
 
-## 🚀 About Me
+## About Me
 
 - 💻 Working in software development within the banking industry.
 - 🏦 Interested in Banking Systems, Card Systems, and Financial Technology.
