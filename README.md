@@ -1,6 +1,6 @@
-# Hi there, I'm Saray Kim 👋
-
 ![comic_underwater_hero](comic_underwater_hero.gif)
+
+# Hi there, I'm Saray Kim 👋
 
 ### Software Developer ◦ Cybersecurity Learner ◦ AI & Machine Learning Enthusiast
 
